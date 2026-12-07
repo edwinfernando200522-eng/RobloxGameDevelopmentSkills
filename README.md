@@ -8,6 +8,10 @@ Portable Agent Skills for building and verifying Roblox games through a connecte
 - `roblox-reference-mesh`: generate and integrate meshes from reference images.
 - `roblox-character-animation`: author and verify R15 character, NPC, and boss animation sets.
 - `roblox-terrain-builder`: build and verify procedural fantasy-island terrain without overwriting protected work.
+- `roblox-advanced-scripting`: audit and build production Luau systems with framework, networking, prediction, math, signals, and cleanup patterns.
+- `roblox-camera-framework`: compose reversible camera layers with collision, springs, lock-on, vehicle views, and mobile/desktop input.
+- `roblox-professional-gui`: build responsive, authored interfaces with safe areas, constraints, asset previews, animation, and loading screens.
+- `roblox-preload-warmup`: preload, decode, and GPU-warm maps, UI, animations, effects, and terrain materials with bounded retries and timeouts.
 
 The canonical skills live under `skills/`. The `.agents/skills/` and `.claude/skills/` folders contain discovery wrappers for Codex and Claude Code.
 
@@ -23,7 +27,7 @@ Use the roblox-terrain-builder skill to inspect the current Studio place before 
 
 ## Use with Claude Code
 
-Run Claude Code from the repository. Claude Code discovers skills from `.claude/skills/`. Use `/roblox-game-build`, `/roblox-reference-mesh`, `/roblox-character-animation`, or `/roblox-terrain-builder` when you want explicit routing.
+Run Claude Code from the repository. Claude Code discovers skills from `.claude/skills/`. Use `/roblox-game-build`, `/roblox-reference-mesh`, `/roblox-character-animation`, `/roblox-terrain-builder`, `/roblox-advanced-scripting`, `/roblox-camera-framework`, `/roblox-professional-gui`, or `/roblox-preload-warmup` when you want explicit routing.
 
 ## Use with Claude Projects or ChatGPT
 

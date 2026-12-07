@@ -1,0 +1,301 @@
+# Complete enabled script inventory
+
+Generated from the three open Studio places by enumerating every enabled `Script`, `LocalScript`, and `ModuleScript` outside `ServerStorage`. Line counts are source-line counts at audit time.
+
+## Mini Militia
+
+Count: 136
+
+- `ReplicatedFirst.LoadingScreenFx` — ModuleScript, 245 lines
+- `ReplicatedFirst.LoadingScreen` — LocalScript, 286 lines
+- `ReplicatedStorage.GunTemplates.GunSkins.AK` — ModuleScript, 18 lines
+- `ReplicatedStorage.GunTemplates.GunSkins.AUG` — ModuleScript, 18 lines
+- `ReplicatedStorage.GunTemplates.GunSkins.AWM` — ModuleScript, 18 lines
+- `ReplicatedStorage.GunTemplates.GunSkins.Kar98` — ModuleScript, 18 lines
+- `ReplicatedStorage.GunTemplates.GunSkins.M4A1` — ModuleScript, 18 lines
+- `ReplicatedStorage.GunTemplates.GunSkins.MP5` — ModuleScript, 18 lines
+- `ReplicatedStorage.GunTemplates.GunSkins.Pistol` — ModuleScript, 18 lines
+- `ReplicatedStorage.GunTemplates.GunSkins.ShotGun` — ModuleScript, 18 lines
+- `ReplicatedStorage.GunTemplates.GunSkins.UZI` — ModuleScript, 18 lines
+- `ReplicatedStorage.Packages.Signal` — ModuleScript, 38 lines
+- `ReplicatedStorage.Packages.Spring` — ModuleScript, 39 lines
+- `ReplicatedStorage.RBX` — ModuleScript, 144 lines
+- `ReplicatedStorage.Shared.BulletSpread` — ModuleScript, 50 lines
+- `ReplicatedStorage.Shared.Catalog.CrateCatalog` — ModuleScript, 243 lines
+- `ReplicatedStorage.Shared.Catalog.ItemCatalog` — ModuleScript, 132 lines
+- `ReplicatedStorage.Shared.Catalog.RankMedals` — ModuleScript, 192 lines
+- `ReplicatedStorage.Shared.Catalog.Rarity` — ModuleScript, 65 lines
+- `ReplicatedStorage.Shared.Catalog.ShopCatalog` — ModuleScript, 134 lines
+- `ReplicatedStorage.Shared.Config.AnnouncementConfig` — ModuleScript, 19 lines
+- `ReplicatedStorage.Shared.Config.CameraConfig` — ModuleScript, 57 lines
+- `ReplicatedStorage.Shared.Config.DualWieldConfig` — ModuleScript, 14 lines
+- `ReplicatedStorage.Shared.Config.FlyCrouchConfig` — ModuleScript, 87 lines
+- `ReplicatedStorage.Shared.Config.GrenadeConfig` — ModuleScript, 80 lines
+- `ReplicatedStorage.Shared.Config.LaserAimConfig` — ModuleScript, 82 lines
+- `ReplicatedStorage.Shared.Config.MovementConfig` — ModuleScript, 21 lines
+- `ReplicatedStorage.Shared.Config.RankConfig` — ModuleScript, 51 lines
+- `ReplicatedStorage.Shared.Config.RetentionConfig` — ModuleScript, 82 lines
+- `ReplicatedStorage.Shared.Config.RoundConfig` — ModuleScript, 57 lines
+- `ReplicatedStorage.Shared.FrameLoop` — ModuleScript, 117 lines
+- `ReplicatedStorage.Shared.GrenadeVisual` — ModuleScript, 304 lines
+- `ReplicatedStorage.Shared.Kill/Death.BlackHole` — ModuleScript, 310 lines
+- `ReplicatedStorage.Shared.Kill/Death.Core.Kit` — ModuleScript, 350 lines
+- `ReplicatedStorage.Shared.Kill/Death.FireHen` — ModuleScript, 399 lines
+- `ReplicatedStorage.Shared.Kill/Death.LightningStrick` — ModuleScript, 421 lines
+- `ReplicatedStorage.Shared.Kill/Death.PumpkinVines` — ModuleScript, 523 lines
+- `ReplicatedStorage.Shared.LocalAimSnapshot` — ModuleScript, 32 lines
+- `ReplicatedStorage.Shared.MobileAimMath` — ModuleScript, 185 lines
+- `ReplicatedStorage.Shared.MobileAimState` — ModuleScript, 29 lines
+- `ReplicatedStorage.Shared.MobileMoveMath` — ModuleScript, 115 lines
+- `ReplicatedStorage.Shared.MuzzleBlock` — ModuleScript, 51 lines
+- `ReplicatedStorage.Shared.PlatformState` — ModuleScript, 48 lines
+- `ReplicatedStorage.Shared.PriceCache` — ModuleScript, 114 lines
+- `ReplicatedStorage.Shared.Remotes` — ModuleScript, 74 lines
+- `ReplicatedStorage.Shared.SpawnService` — ModuleScript, 102 lines
+- `ReplicatedStorage.Shared.UIFit` — ModuleScript, 110 lines
+- `ReplicatedStorage.TrailerMode.Config` — ModuleScript, 53 lines
+- `ServerScriptService.BottomLineKillZone` — ModuleScript, 96 lines
+- `ServerScriptService.GameplayAssetManifest` — Script, 38 lines
+- `ServerScriptService.MapAssetManifest` — Script, 37 lines
+- `ServerScriptService.MapPickups` — ModuleScript, 285 lines
+- `ServerScriptService.MapService` — ModuleScript, 57 lines
+- `ServerScriptService.MapWeaponSpawner` — ModuleScript, 186 lines
+- `ServerScriptService.PlayerStatsServer` — ModuleScript, 271 lines
+- `ServerScriptService.ProfileStore` — ModuleScript, 2243 lines
+- `ServerScriptService.ServerLoader` — Script, 73 lines
+- `ServerScriptService.Services.Announcements` — ModuleScript, 58 lines
+- `ServerScriptService.Services.BackWeapon` — ModuleScript, 219 lines
+- `ServerScriptService.Services.BasicCrateBox` — ModuleScript, 67 lines
+- `ServerScriptService.Services.CrateBox` — ModuleScript, 61 lines
+- `ServerScriptService.Services.CrateService.Crates` — ModuleScript, 65 lines
+- `ServerScriptService.Services.CrateService.Currency` — ModuleScript, 74 lines
+- `ServerScriptService.Services.CrateService.Inventory` — ModuleScript, 157 lines
+- `ServerScriptService.Services.CrateService.Limited` — ModuleScript, 117 lines
+- `ServerScriptService.Services.CrateService` — ModuleScript, 246 lines
+- `ServerScriptService.Services.DeathSound` — ModuleScript, 87 lines
+- `ServerScriptService.Services.DebugCommands` — ModuleScript, 160 lines
+- `ServerScriptService.Services.DonationService` — ModuleScript, 194 lines
+- `ServerScriptService.Services.DualWieldService` — ModuleScript, 236 lines
+- `ServerScriptService.Services.FlyCrouch` — ModuleScript, 199 lines
+- `ServerScriptService.Services.GlobalLeaderboard` — ModuleScript, 178 lines
+- `ServerScriptService.Services.Grenades` — ModuleScript, 452 lines
+- `ServerScriptService.Services.GunFire` — ModuleScript, 928 lines
+- `ServerScriptService.Services.GunSkin` — ModuleScript, 468 lines
+- `ServerScriptService.Services.KillEffectService` — ModuleScript, 215 lines
+- `ServerScriptService.Services.LagCompensation` — ModuleScript, 91 lines
+- `ServerScriptService.Services.LaserAim` — ModuleScript, 808 lines
+- `ServerScriptService.Services.LimitedStockLedger` — ModuleScript, 122 lines
+- `ServerScriptService.Services.LimitedStockService` — ModuleScript, 246 lines
+- `ServerScriptService.Services.MeleeService` — ModuleScript, 106 lines
+- `ServerScriptService.Services.MonetizationService` — ModuleScript, 365 lines
+- `ServerScriptService.Services.MovementGuard` — ModuleScript, 170 lines
+- `ServerScriptService.Services.RankService` — ModuleScript, 95 lines
+- `ServerScriptService.Services.RealmPortal` — ModuleScript, 71 lines
+- `ServerScriptService.Services.RetentionService` — ModuleScript, 309 lines
+- `ServerScriptService.Services.RoundManager` — ModuleScript, 22 lines
+- `ServerScriptService.Services.TradeService` — ModuleScript, 592 lines
+- `ServerScriptService.Services.WarzoneEntry` — ModuleScript, 272 lines
+- `ServerScriptService.Services.WeaponPickup` — ModuleScript, 658 lines
+- `ServerScriptService.SkyboxService` — ModuleScript, 91 lines
+- `ServerScriptService.ThrowablePickups` — ModuleScript, 215 lines
+- `ServerScriptService.WarzoneTracker` — ModuleScript, 51 lines
+- `StarterGui.DamageIndicatorGui.DamageIndicatorHandler` — LocalScript, 329 lines
+- `StarterGui.DeathScoreboardGui.DeathScoreboardController` — LocalScript, 264 lines
+- `StarterGui.InventoryWindow.InventoryController` — LocalScript, 2 lines
+- `StarterGui.InventoryWindow.Modules.InventoryController` — ModuleScript, 866 lines
+- `StarterGui.KillTokenCounter.KillTokenCounterController` — LocalScript, 66 lines
+- `StarterGui.LobbyHud.LobbyHudController` — LocalScript, 91 lines
+- `StarterGui.MiniMilitiaHUD.HUDController` — LocalScript, 4 lines
+- `StarterGui.MiniMilitiaHUD.Modules.HUDController` — ModuleScript, 1177 lines
+- `StarterGui.Spinner.Modules.ResultStyle` — ModuleScript, 278 lines
+- `StarterGui.Spinner.Modules.SpinnerController` — ModuleScript, 1765 lines
+- `StarterGui.Spinner.SpinnerController` — LocalScript, 2 lines
+- `StarterGui.StoreWindow.StoreController` — LocalScript, 581 lines
+- `StarterGui.TradePlayerList.Modules.TradeController` — ModuleScript, 741 lines
+- `StarterGui.TradePlayerList.TradeController` — LocalScript, 2 lines
+- `StarterGui.WeaponPickupPrompt.Modules.PickupPromptController` — ModuleScript, 522 lines
+- `StarterGui.WeaponPickupPrompt.PickupPromptController` — LocalScript, 4 lines
+- `StarterPlayer.StarterPlayerScripts.CameraController` — ModuleScript, 234 lines
+- `StarterPlayer.StarterPlayerScripts.Client.AnnouncementController` — ModuleScript, 241 lines
+- `StarterPlayer.StarterPlayerScripts.Client.CrateIdleController` — ModuleScript, 99 lines
+- `StarterPlayer.StarterPlayerScripts.Client.DonationBoardController` — ModuleScript, 316 lines
+- `StarterPlayer.StarterPlayerScripts.Client.DualWieldController` — ModuleScript, 60 lines
+- `StarterPlayer.StarterPlayerScripts.Client.DynamicSpeed` — ModuleScript, 136 lines
+- `StarterPlayer.StarterPlayerScripts.Client.EntranceBoardController` — ModuleScript, 83 lines
+- `StarterPlayer.StarterPlayerScripts.Client.FlyCrouchController` — ModuleScript, 526 lines
+- `StarterPlayer.StarterPlayerScripts.Client.GrenadeClient` — ModuleScript, 464 lines
+- `StarterPlayer.StarterPlayerScripts.Client.GunAssetPreloader` — ModuleScript, 548 lines
+- `StarterPlayer.StarterPlayerScripts.Client.GunClient` — ModuleScript, 1496 lines
+- `StarterPlayer.StarterPlayerScripts.Client.KillEffectController` — ModuleScript, 152 lines
+- `StarterPlayer.StarterPlayerScripts.Client.KillFeedController` — ModuleScript, 217 lines
+- `StarterPlayer.StarterPlayerScripts.Client.KillStreak` — ModuleScript, 181 lines
+- `StarterPlayer.StarterPlayerScripts.Client.LaserAimController` — ModuleScript, 783 lines
+- `StarterPlayer.StarterPlayerScripts.Client.MapGravity` — ModuleScript, 44 lines
+- `StarterPlayer.StarterPlayerScripts.Client.MapPickupsClient` — ModuleScript, 71 lines
+- `StarterPlayer.StarterPlayerScripts.Client.MapVoteController` — ModuleScript, 909 lines
+- `StarterPlayer.StarterPlayerScripts.Client.MobileAimController` — ModuleScript, 649 lines
+- `StarterPlayer.StarterPlayerScripts.Client.PlaneMovementConstraint` — ModuleScript, 108 lines
+- `StarterPlayer.StarterPlayerScripts.Client.RankTagClient` — ModuleScript, 141 lines
+- `StarterPlayer.StarterPlayerScripts.Client.RealmPortalClient` — ModuleScript, 27 lines
+- `StarterPlayer.StarterPlayerScripts.Client.ResetHandler` — ModuleScript, 56 lines
+- `StarterPlayer.StarterPlayerScripts.Client.RetentionController` — ModuleScript, 878 lines
+- `StarterPlayer.StarterPlayerScripts.Client.WarzoneTransitionController` — ModuleScript, 426 lines
+- `StarterPlayer.StarterPlayerScripts.ClientLoader` — LocalScript, 83 lines
+- `StarterPlayer.StarterPlayerScripts.HalloweenShowcaseClient` — LocalScript, 144 lines
+
+## MAP1
+
+Count: 75
+
+- `ReplicatedFirst.ArrivalWarmup` — ModuleScript, 84 lines
+- `ReplicatedFirst.CoastalArrival` — LocalScript, 63 lines
+- `ReplicatedStorage.MAP1BoardingConfig` — ModuleScript, 34 lines
+- `ReplicatedStorage.MAP1CameraKit.CameraCollision` — ModuleScript, 62 lines
+- `ReplicatedStorage.MAP1CameraKit.Spring` — ModuleScript, 79 lines
+- `ReplicatedStorage.MAP1CameraKit.Util` — ModuleScript, 30 lines
+- `ReplicatedStorage.MAP1Core.MathKit` — ModuleScript, 64 lines
+- `ReplicatedStorage.MAP1Core.NetRouter` — ModuleScript, 194 lines
+- `ReplicatedStorage.MAP1Core.Signal` — ModuleScript, 32 lines
+- `ReplicatedStorage.MAP1Driving.Config.DrivingConfig` — ModuleScript, 18 lines
+- `ReplicatedStorage.MAP1Driving.Config.RigConfig` — ModuleScript, 76 lines
+- `ReplicatedStorage.MAP1Driving.Net.VehiclePackets` — ModuleScript, 12 lines
+- `ReplicatedStorage.MAP1Driving.Util.ExitPose` — ModuleScript, 94 lines
+- `ReplicatedStorage.MAP1Driving.Util.VehicleDrive` — ModuleScript, 86 lines
+- `ReplicatedStorage.MAP1Driving.Util.VehicleDynamics` — ModuleScript, 38 lines
+- `ReplicatedStorage.MAP1Driving.Util.VehiclePhysics` — ModuleScript, 250 lines
+- `ReplicatedStorage.MAP1Driving.Util.VehicleTuning` — ModuleScript, 53 lines
+- `ReplicatedStorage.MAP1HudMap` — ModuleScript, 261 lines
+- `ReplicatedStorage.MAP1Movement` — ModuleScript, 14 lines
+- `ReplicatedStorage.MAP1Perf.Settings` — ModuleScript, 34 lines
+- `ReplicatedStorage.MAP1Perf.Trace` — ModuleScript, 145 lines
+- `ReplicatedStorage.PlayerStateRegistry` — ModuleScript, 222 lines
+- `ServerScriptService.MAP1Perf.PerfServer` — Script, 109 lines
+- `ServerScriptService.MAP1Perf.PerfStore` — ModuleScript, 471 lines
+- `ServerScriptService.MAP1Police.Config` — ModuleScript, 110 lines
+- `ServerScriptService.MAP1Police.Hooks` — ModuleScript, 6 lines
+- `ServerScriptService.MAP1Police.Hub` — ModuleScript, 22 lines
+- `ServerScriptService.MAP1Police.Jail` — ModuleScript, 220 lines
+- `ServerScriptService.MAP1Police.PoliceDriver` — ModuleScript, 738 lines
+- `ServerScriptService.MAP1Police.Police` — ModuleScript, 1600 lines
+- `ServerScriptService.MAP1Police.Run` — Script, 106 lines
+- `ServerScriptService.MAP1Police.Uniform` — ModuleScript, 49 lines
+- `ServerScriptService.MAP1Police.Wanted` — ModuleScript, 156 lines
+- `ServerScriptService.MAP1Simulation.BoardingPoints` — ModuleScript, 116 lines
+- `ServerScriptService.MAP1Simulation.DistrictPopulation` — ModuleScript, 55 lines
+- `ServerScriptService.MAP1Simulation.Driveable` — ModuleScript, 334 lines
+- `ServerScriptService.MAP1Simulation.PassengerService` — ModuleScript, 100 lines
+- `ServerScriptService.MAP1Simulation.Pedestrians` — ModuleScript, 311 lines
+- `ServerScriptService.MAP1Simulation.Reclaim` — ModuleScript, 118 lines
+- `ServerScriptService.MAP1Simulation.Routes` — ModuleScript, 151 lines
+- `ServerScriptService.MAP1Simulation.Run` — Script, 106 lines
+- `ServerScriptService.MAP1Simulation.SeatFit` — ModuleScript, 109 lines
+- `ServerScriptService.MAP1Simulation.Signals` — ModuleScript, 67 lines
+- `ServerScriptService.MAP1Simulation.Traffic` — ModuleScript, 502 lines
+- `ServerScriptService.MAP1Simulation.VehicleAuthority` — ModuleScript, 37 lines
+- `ServerScriptService.MAP1Simulation.VehicleExit` — ModuleScript, 78 lines
+- `ServerScriptService.MAP1Simulation.VehicleRig` — ModuleScript, 334 lines
+- `ServerScriptService.MAP1Simulation.Walkways` — ModuleScript, 68 lines
+- `ServerScriptService.MAP1Training.CombatTracks` — ModuleScript, 32 lines
+- `ServerScriptService.MAP1Training.ResidentCombat` — ModuleScript, 736 lines
+- `ServerScriptService.MAP1Training.Run` — Script, 129 lines
+- `ServerScriptService.MAP1Training.StreetCombat` — Script, 263 lines
+- `ServerScriptService.MAP1Training.TrainingClips` — ModuleScript, 33 lines
+- `ServerScriptService.ProfileStore` — ModuleScript, 2243 lines
+- `StarterGui.MAP1 City HUD.Controller` — LocalScript, 549 lines
+- `StarterGui.MAP1 Training HUD.Controller` — LocalScript, 157 lines
+- `StarterGui.MAP1 Vehicle HUD.Controller` — LocalScript, 256 lines
+- `StarterGui.MAP1 Vehicle HUD.VehicleCamera` — ModuleScript, 235 lines
+- `StarterGui.MAP1 Wanted HUD.Controller` — LocalScript, 161 lines
+- `StarterPlayer.StarterCharacterScripts.MAP1R6Movement` — LocalScript, 24 lines
+- `StarterPlayer.StarterCharacterScripts.MAP1SprintAnim` — LocalScript, 57 lines
+- `StarterPlayer.StarterPlayerScripts.DriveWatcher` — LocalScript, 251 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1BoardingUI` — LocalScript, 144 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1LockOn` — LocalScript, 712 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1MobileQuality` — LocalScript, 102 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1OwnerBoarding` — LocalScript, 51 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1PassengerRide` — LocalScript, 69 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1PerfClient` — LocalScript, 163 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1SeatExchange` — LocalScript, 45 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1SkidMarks` — LocalScript, 47 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1TrafficVisuals` — LocalScript, 293 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1Vehicles.LocalVehicleController` — ModuleScript, 35 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1Vehicles.VehicleInput` — ModuleScript, 39 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1Vehicles.WheelVisuals` — ModuleScript, 52 lines
+- `StarterPlayer.StarterPlayerScripts.MAP1Vehicles` — LocalScript, 107 lines
+
+## Survival
+
+Count: 70
+
+- `ReplicatedFirst.PreloadTerrainMaterials` — LocalScript, 147 lines
+- `ReplicatedStorage.GameData` — ModuleScript, 1109 lines
+- `ReplicatedStorage.MovementFramework.CameraRig` — ModuleScript, 115 lines
+- `ReplicatedStorage.MovementFramework.Controller` — ModuleScript, 248 lines
+- `ReplicatedStorage.MovementFramework.Core.Config` — ModuleScript, 152 lines
+- `ReplicatedStorage.MovementFramework.Core.Janitor` — ModuleScript, 51 lines
+- `ReplicatedStorage.MovementFramework.Core.MathUtil` — ModuleScript, 136 lines
+- `ReplicatedStorage.MovementFramework.Core.Net` — ModuleScript, 55 lines
+- `ReplicatedStorage.MovementFramework.Core.Registry` — ModuleScript, 24 lines
+- `ReplicatedStorage.MovementFramework.Core.Signal` — ModuleScript, 65 lines
+- `ReplicatedStorage.MovementFramework.Core.StateMachine` — ModuleScript, 42 lines
+- `ReplicatedStorage.MovementFramework.Features.BodyLean` — ModuleScript, 180 lines
+- `ReplicatedStorage.MovementFramework.Features.CameraBob` — ModuleScript, 89 lines
+- `ReplicatedStorage.MovementFramework.Features.CameraCollision` — ModuleScript, 96 lines
+- `ReplicatedStorage.MovementFramework.Features.Crouch` — ModuleScript, 268 lines
+- `ReplicatedStorage.MovementFramework.Features.Landing` — ModuleScript, 96 lines
+- `ReplicatedStorage.MovementFramework.Features.NetSync` — ModuleScript, 81 lines
+- `ReplicatedStorage.MovementFramework.Features.ShiftLock` — ModuleScript, 79 lines
+- `ReplicatedStorage.MovementFramework.Features.Sprint` — ModuleScript, 56 lines
+- `ReplicatedStorage.MovementFramework.Features.VelocityFX` — ModuleScript, 81 lines
+- `ReplicatedStorage.MovementFramework.Features.Water` — ModuleScript, 68 lines
+- `ReplicatedStorage.ProfileService` — ModuleScript, 2414 lines
+- `ReplicatedStorage.SwordModule` — ModuleScript, 222 lines
+- `ReplicatedStorage.ToolModule` — ModuleScript, 174 lines
+- `ReplicatedStorage.Tools.HealSpell.DrinkTool` — LocalScript, 88 lines
+- `ReplicatedStorage.Tools.IronSword.sword` — LocalScript, 28 lines
+- `ReplicatedStorage.Tools.Stick.BasicStick_Tool` — LocalScript, 26 lines
+- `ReplicatedStorage.Tools.StoneAxe.LocalScript` — LocalScript, 26 lines
+- `ReplicatedStorage.Tools.WoodAxe.LocalScript` — LocalScript, 26 lines
+- `ServerScriptService.BoatServer` — Script, 956 lines
+- `ServerScriptService.CraftingServer` — Script, 337 lines
+- `ServerScriptService.DisableDefaultShiftLock` — Script, 8 lines
+- `ServerScriptService.DropManager` — ModuleScript, 248 lines
+- `ServerScriptService.MovementServer` — Script, 118 lines
+- `ServerScriptService.NPCManager` — Script, 451 lines
+- `ServerScriptService.NPCModules.BodyguardAI` — ModuleScript, 202 lines
+- `ServerScriptService.NPCModules.FinalBossAI` — ModuleScript, 519 lines
+- `ServerScriptService.NPCModules.IslandBossAI` — ModuleScript, 850 lines
+- `ServerScriptService.NPCModules.NPCCore` — ModuleScript, 793 lines
+- `ServerScriptService.NPCModules.PiranhaAI` — ModuleScript, 321 lines
+- `ServerScriptService.NPCModules.StandardNPC_AI` — ModuleScript, 197 lines
+- `ServerScriptService.PlayerManager` — Script, 324 lines
+- `ServerScriptService.Ragdoll.RagdollV3` — LocalScript, 137 lines
+- `ServerScriptService.Ragdoll` — Script, 7 lines
+- `ServerScriptService.ResourceManager` — Script, 205 lines
+- `ServerScriptService.ShopServer` — Script, 154 lines
+- `ServerScriptService.SpellServer` — Script, 139 lines
+- `ServerScriptService.heal` — Script, 1 lines
+- `StarterGui.Bobbing Camera` — LocalScript, 109 lines
+- `StarterGui.LevelUpGui.LevelUpHandler` — LocalScript, 69 lines
+- `StarterGui.SprintGui.SprintButtonController` — LocalScript, 122 lines
+- `StarterPack.HealSpell.DrinkTool` — LocalScript, 88 lines
+- `StarterPack.Stick.BasicStick_Tool` — LocalScript, 26 lines
+- `StarterPack.WaterKatana.sword` — LocalScript, 28 lines
+- `StarterPlayer.StarterCharacterScripts.Animate` — LocalScript, 609 lines
+- `StarterPlayer.StarterCharacterScripts.MovementClient` — LocalScript, 52 lines
+- `StarterPlayer.StarterPlayerScripts.AdvancedCraftingClient` — LocalScript, 886 lines
+- `StarterPlayer.StarterPlayerScripts.ClientMain` — LocalScript, 522 lines
+- `StarterPlayer.StarterPlayerScripts.InventoryClient` — LocalScript, 756 lines
+- `StarterPlayer.StarterPlayerScripts.WindController.WindLines` — ModuleScript, 146 lines
+- `StarterPlayer.StarterPlayerScripts.WindController.WindShake.Octree.OctreeNode` — ModuleScript, 178 lines
+- `StarterPlayer.StarterPlayerScripts.WindController.WindShake.Octree.OctreeRegionUtils` — ModuleScript, 74 lines
+- `StarterPlayer.StarterPlayerScripts.WindController.WindShake.Octree` — ModuleScript, 276 lines
+- `StarterPlayer.StarterPlayerScripts.WindController.WindShake.Settings` — ModuleScript, 51 lines
+- `StarterPlayer.StarterPlayerScripts.WindController.WindShake` — ModuleScript, 316 lines
+- `StarterPlayer.StarterPlayerScripts.WindController` — LocalScript, 26 lines
+- `Workspace.Model.Idle.AnimSaves.Sword Idle.Keyframe.HumanoidRootPart.Torso.Right Leg.LightConfig.EasyConfiguration` — ModuleScript, 149 lines
+- `Workspace.Model.Idle.AnimSaves.Sword Idle.Keyframe.HumanoidRootPart.Torso.Right Leg.LightConfig.Type` — ModuleScript, 209 lines
+- `Workspace.Model.Idle.AnimSaves.Sword Idle.Keyframe.HumanoidRootPart.Torso.Right Leg.LightConfig` — Script, 288 lines
+- `Workspace.Sword.sword` — LocalScript, 28 lines
+
+
