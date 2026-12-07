@@ -11,6 +11,8 @@ Portable Agent Skills for building and verifying Roblox games through a connecte
 
 The canonical skills live under `skills/`. The `.agents/skills/` and `.claude/skills/` folders contain discovery wrappers for Codex and Claude Code.
 
+The long-form implementation examples are kept in `skills/roblox-character-animation/scripts/dense_animation_engine.luau` and `skills/roblox-terrain-builder/scripts/island_terrain_generator.luau`. They are reference implementations, not permission to mutate a live place without inspection and authorization.
+
 ## Use with Codex
 
 Open or clone this repository as the project. Codex discovers repository skills from `.agents/skills/`. Ask naturally for a Roblox task, or invoke a skill explicitly when supported:

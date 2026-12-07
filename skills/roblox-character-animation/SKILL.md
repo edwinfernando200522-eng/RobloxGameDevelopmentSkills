@@ -31,4 +31,5 @@ Work on a copy or staging rig. Discover the rig and its joint model before gener
 
 Read `references/animation-quality.md` for the default set, batching strategy, FK checks, and marker conventions.
 Read `../roblox-game-build/references/studio-capabilities.md` before calling `mcp__Roblox_Studio__execute_luau`.
+Use `scripts/dense_animation_engine.luau` as the full implementation example. It preserves the original setup and bake engine; execute its sections as separate bounded calls, replace the example rig path, and add/adapt the animation definitions for the inspected rig.
 

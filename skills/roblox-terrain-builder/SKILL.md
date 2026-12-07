@@ -30,4 +30,5 @@ Terrain is high-impact and often hand-edited. Inspect first, calculate bounds, a
 - Keep generator code separate from this instruction file and version it.
 
 Read `references/terrain-quality.md` for chunking, height-field, material, and verification guidance. Read `../roblox-game-build/references/studio-capabilities.md` for `list_roblox_studios`, `execute_luau`, `screen_capture`, and `save_place` call details. Read a project profile only when the user has supplied one for the active place.
+Use `scripts/island_terrain_generator.luau` as the full implementation example. It preserves the original voxel, island-field, river, cave, arch, spire, and chunk-building functions; adapt its config and bounds instead of running its example coordinates blindly.
 
