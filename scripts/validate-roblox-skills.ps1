@@ -20,6 +20,30 @@ foreach ($file in $skillFiles) {
 }
 
 $canonical = Join-Path $root 'skills'
+$protocolFiles = @('AGENTS.md', 'CLAUDE.md', 'REPOSITORY_READ_ORDER.md', 'skill-manifest.json')
+foreach ($protocolFile in $protocolFiles) {
+    $protocolPath = Join-Path $root $protocolFile
+    if (-not (Test-Path -LiteralPath $protocolPath -PathType Leaf)) {
+        $errors.Add("missing repository reading protocol file: $protocolPath")
+    }
+}
+
+$manifestPath = Join-Path $root 'skill-manifest.json'
+if (Test-Path -LiteralPath $manifestPath -PathType Leaf) {
+    try {
+        $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
+        foreach ($manifestFile in $manifest.trackedTextFiles) {
+            $manifestFilePath = Join-Path $root $manifestFile
+            if (-not (Test-Path -LiteralPath $manifestFilePath -PathType Leaf)) {
+                $errors.Add("manifest lists missing file: $manifestFile")
+            }
+        }
+    }
+    catch {
+        $errors.Add("invalid skill-manifest.json: $($_.Exception.Message)")
+    }
+}
+
 foreach ($wrapper in @((Join-Path $root '.agents\skills'), (Join-Path $root '.claude\skills'))) {
     if (-not (Test-Path $wrapper)) { $errors.Add("missing wrapper root: $wrapper"); continue }
     foreach ($dir in Get-ChildItem -LiteralPath $wrapper -Directory) {

@@ -2,6 +2,10 @@
 
 Portable Agent Skills for building and verifying Roblox games through a connected Roblox Studio workflow.
 
+## Important: read the complete bundle
+
+This README is only a summary and routing page. It is not the complete skill source. When this repository is attached or opened for a Roblox task, read [`REPOSITORY_READ_ORDER.md`](REPOSITORY_READ_ORDER.md), [`skill-manifest.json`](skill-manifest.json), every canonical `skills/**/SKILL.md`, every linked reference, and every example script before claiming that the repository was inspected. Codex should follow [`AGENTS.md`](AGENTS.md); Claude should follow [`CLAUDE.md`](CLAUDE.md). A URL-only connector that exposes only the README has not provided enough access for a full audit.
+
 ## Included skills
 
 - `roblox-game-build`: inspect, implement, playtest, and verify general Roblox game changes.
