@@ -30,4 +30,5 @@ Work on a copy or staging rig. Discover the rig and its joint model before gener
 - Keep a failed generation available only long enough to diagnose it, then clean it up without deleting unrelated user work.
 
 Read `references/animation-quality.md` for the default set, batching strategy, FK checks, and marker conventions.
+Read `../roblox-game-build/references/studio-capabilities.md` before calling `mcp__Roblox_Studio__execute_luau`.
 
