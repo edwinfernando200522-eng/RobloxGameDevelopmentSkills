@@ -8,6 +8,10 @@ This document exists because a GitHub URL can be attached as a source without au
 
 Binary files may be skipped only if they exist; this repository currently contains text, Luau, PowerShell, and JSON/Markdown resources. If a connector cannot retrieve a file, record its path and stop short of claiming complete understanding.
 
+## Advanced tier (read first)
+
+Before the procedure below, read `ADVANCED_SKILLS_INDEX.md` and `skills/roblox-pro-operating-system/SKILL.md`; they govern every task. `NOTICE-ADVANCED.md` records provenance and licences. The advanced skills and their references are tracked files and are covered by the full-read steps below.
+
 ## Procedure
 
 1. Enumerate with `git ls-files` (or the connector's equivalent).

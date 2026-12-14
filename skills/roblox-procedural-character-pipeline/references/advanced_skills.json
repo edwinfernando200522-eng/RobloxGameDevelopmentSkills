@@ -1,0 +1,659 @@
+{
+  "source": "Elemental Fighters v4 (move4.py)",
+  "rig": "R15, 17 nodes, 181 keyframes/clip (0..180), sampled at duration/180",
+  "scale_note": "d is root-offset in demo-rig units multiplied by S=1.999584",
+  "skills": {
+    "FlipJump": {
+      "category": "flip",
+      "duration_s": 1.2,
+      "priority": 2,
+      "loop": false,
+      "events": [
+        {
+          "frame": 6,
+          "time": 0.04,
+          "name": "Anticipation",
+          "value": "Flip"
+        },
+        {
+          "frame": 42,
+          "time": 0.28,
+          "name": "Takeoff",
+          "value": "Both"
+        },
+        {
+          "frame": 71,
+          "time": 0.4733,
+          "name": "Tuck",
+          "value": "Front"
+        },
+        {
+          "frame": 119,
+          "time": 0.7933,
+          "name": "Apex",
+          "value": "Flip"
+        },
+        {
+          "frame": 156,
+          "time": 1.04,
+          "name": "Open",
+          "value": "Flip"
+        },
+        {
+          "frame": 178,
+          "time": 1.1867,
+          "name": "PrepareLand",
+          "value": "Flip"
+        }
+      ],
+      "root_peak_height": 6.69,
+      "root_min_height": -1.288
+    },
+    "FlipLand": {
+      "category": "flip",
+      "duration_s": 0.6,
+      "priority": 2,
+      "loop": false,
+      "events": [
+        {
+          "frame": 30,
+          "time": 0.1,
+          "name": "Land",
+          "value": "Both"
+        },
+        {
+          "frame": 59,
+          "time": 0.1967,
+          "name": "Compress",
+          "value": "Flip"
+        },
+        {
+          "frame": 121,
+          "time": 0.4033,
+          "name": "Control",
+          "value": "Return"
+        },
+        {
+          "frame": 176,
+          "time": 0.5867,
+          "name": "Recovered",
+          "value": "Flip"
+        }
+      ],
+      "root_peak_height": 0.0,
+      "root_min_height": -3.898
+    },
+    "CastLeft": {
+      "category": "cast",
+      "duration_s": 0.8,
+      "priority": 2,
+      "loop": false,
+      "events": [
+        {
+          "frame": 8,
+          "time": 0.0356,
+          "name": "Charge",
+          "value": "Left"
+        },
+        {
+          "frame": 57,
+          "time": 0.2533,
+          "name": "Sweep",
+          "value": "Left"
+        },
+        {
+          "frame": 84,
+          "time": 0.3733,
+          "name": "Release",
+          "value": "Left"
+        },
+        {
+          "frame": 121,
+          "time": 0.5378,
+          "name": "EndCast",
+          "value": "Left"
+        },
+        {
+          "frame": 171,
+          "time": 0.76,
+          "name": "Recovered",
+          "value": "Left"
+        }
+      ],
+      "root_peak_height": 0.0,
+      "root_min_height": -0.388
+    },
+    "CastRight": {
+      "category": "cast",
+      "duration_s": 0.85,
+      "priority": 2,
+      "loop": false,
+      "events": [
+        {
+          "frame": 9,
+          "time": 0.0425,
+          "name": "Charge",
+          "value": "Right"
+        },
+        {
+          "frame": 58,
+          "time": 0.2739,
+          "name": "Sweep",
+          "value": "Right"
+        },
+        {
+          "frame": 89,
+          "time": 0.4203,
+          "name": "Release",
+          "value": "Right"
+        },
+        {
+          "frame": 128,
+          "time": 0.6044,
+          "name": "EndCast",
+          "value": "Right"
+        },
+        {
+          "frame": 172,
+          "time": 0.8122,
+          "name": "Recovered",
+          "value": "Right"
+        }
+      ],
+      "root_peak_height": 0.0,
+      "root_min_height": -0.388
+    },
+    "CastBoth": {
+      "category": "cast",
+      "duration_s": 1.15,
+      "priority": 2,
+      "loop": false,
+      "events": [
+        {
+          "frame": 8,
+          "time": 0.0511,
+          "name": "Charge",
+          "value": "Both"
+        },
+        {
+          "frame": 68,
+          "time": 0.4344,
+          "name": "Gather",
+          "value": "Both"
+        },
+        {
+          "frame": 107,
+          "time": 0.6836,
+          "name": "Release",
+          "value": "Both"
+        },
+        {
+          "frame": 137,
+          "time": 0.8753,
+          "name": "EndCast",
+          "value": "Both"
+        },
+        {
+          "frame": 174,
+          "time": 1.1117,
+          "name": "Recovered",
+          "value": "Both"
+        }
+      ],
+      "root_peak_height": 0.0,
+      "root_min_height": -0.648
+    },
+    "HitLeft": {
+      "category": "hit",
+      "duration_s": 0.5,
+      "priority": 3,
+      "loop": false,
+      "events": [
+        {
+          "frame": 1,
+          "time": 0.0028,
+          "name": "Hit",
+          "value": "Left"
+        },
+        {
+          "frame": 32,
+          "time": 0.0889,
+          "name": "Recoil",
+          "value": "Left"
+        },
+        {
+          "frame": 110,
+          "time": 0.3056,
+          "name": "Control",
+          "value": "Left"
+        },
+        {
+          "frame": 175,
+          "time": 0.4861,
+          "name": "Recovered",
+          "value": "Left"
+        }
+      ],
+      "root_peak_height": 0.0,
+      "root_min_height": -0.375
+    },
+    "HitRight": {
+      "category": "hit",
+      "duration_s": 0.5,
+      "priority": 3,
+      "loop": false,
+      "events": [
+        {
+          "frame": 1,
+          "time": 0.0028,
+          "name": "Hit",
+          "value": "Right"
+        },
+        {
+          "frame": 35,
+          "time": 0.0972,
+          "name": "Recoil",
+          "value": "Right"
+        },
+        {
+          "frame": 110,
+          "time": 0.3056,
+          "name": "Control",
+          "value": "Right"
+        },
+        {
+          "frame": 175,
+          "time": 0.4861,
+          "name": "Recovered",
+          "value": "Right"
+        }
+      ],
+      "root_peak_height": 0.0,
+      "root_min_height": -0.375
+    },
+    "HitBody": {
+      "category": "hit",
+      "duration_s": 0.65,
+      "priority": 3,
+      "loop": false,
+      "events": [
+        {
+          "frame": 1,
+          "time": 0.0036,
+          "name": "Hit",
+          "value": "Body"
+        },
+        {
+          "frame": 45,
+          "time": 0.1625,
+          "name": "Recoil",
+          "value": "Body"
+        },
+        {
+          "frame": 110,
+          "time": 0.3972,
+          "name": "Control",
+          "value": "Body"
+        },
+        {
+          "frame": 175,
+          "time": 0.6319,
+          "name": "Recovered",
+          "value": "Body"
+        }
+      ],
+      "root_peak_height": 0.053,
+      "root_min_height": -0.688
+    },
+    "HitStagger": {
+      "category": "hit",
+      "duration_s": 0.9,
+      "priority": 3,
+      "loop": false,
+      "events": [
+        {
+          "frame": 1,
+          "time": 0.005,
+          "name": "Hit",
+          "value": "Stagger"
+        },
+        {
+          "frame": 49,
+          "time": 0.245,
+          "name": "Recoil",
+          "value": "Stagger"
+        },
+        {
+          "frame": 76,
+          "time": 0.38,
+          "name": "Footstep",
+          "value": "Right"
+        },
+        {
+          "frame": 110,
+          "time": 0.55,
+          "name": "Control",
+          "value": "Stagger"
+        },
+        {
+          "frame": 175,
+          "time": 0.875,
+          "name": "Recovered",
+          "value": "Stagger"
+        }
+      ],
+      "root_peak_height": 0.0,
+      "root_min_height": -0.854
+    },
+    "FlipJumpLand": {
+      "category": "flip",
+      "duration_s": 1.8,
+      "frames": 241,
+      "combined_from": [
+        "FlipJump",
+        "FlipLand"
+      ],
+      "events": [
+        {
+          "frame": 5,
+          "time": 0.04,
+          "name": "Anticipation",
+          "value": "Flip"
+        },
+        {
+          "frame": 37,
+          "time": 0.28,
+          "name": "Takeoff",
+          "value": "Both"
+        },
+        {
+          "frame": 63,
+          "time": 0.473333333,
+          "name": "Tuck",
+          "value": "Front"
+        },
+        {
+          "frame": 106,
+          "time": 0.793333333,
+          "name": "Apex",
+          "value": "Flip"
+        },
+        {
+          "frame": 139,
+          "time": 1.04,
+          "name": "Open",
+          "value": "Flip"
+        },
+        {
+          "frame": 158,
+          "time": 1.18666667,
+          "name": "PrepareLand",
+          "value": "Flip"
+        },
+        {
+          "frame": 173,
+          "time": 1.3,
+          "name": "Land",
+          "value": "Both"
+        },
+        {
+          "frame": 186,
+          "time": 1.39666667,
+          "name": "Compress",
+          "value": "Flip"
+        },
+        {
+          "frame": 214,
+          "time": 1.60333333,
+          "name": "Control",
+          "value": "Return"
+        },
+        {
+          "frame": 238,
+          "time": 1.78666667,
+          "name": "Recovered",
+          "value": "Flip"
+        }
+      ],
+      "note": "post4.py stitches both, FlipJump last pose == FlipLand first pose"
+    }
+  },
+  "curves": {
+    "FlipJump": {
+      "spin_deg": [
+        [
+          0,
+          0
+        ],
+        [
+          39,
+          0
+        ],
+        [
+          56,
+          16
+        ],
+        [
+          76,
+          51
+        ],
+        [
+          106,
+          137
+        ],
+        [
+          128,
+          220
+        ],
+        [
+          151,
+          302
+        ],
+        [
+          174,
+          352
+        ],
+        [
+          189,
+          360
+        ],
+        [
+          270,
+          360
+        ]
+      ],
+      "tuck": [
+        [
+          0,
+          0
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          65,
+          0.12
+        ],
+        [
+          87,
+          0.89
+        ],
+        [
+          112,
+          1
+        ],
+        [
+          138,
+          0.93
+        ],
+        [
+          160,
+          0.38
+        ],
+        [
+          180,
+          0.036
+        ],
+        [
+          195,
+          0
+        ],
+        [
+          270,
+          0
+        ]
+      ],
+      "squat": [
+        [
+          0,
+          0
+        ],
+        [
+          11,
+          0.12
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          192,
+          0
+        ],
+        [
+          210,
+          1
+        ],
+        [
+          223,
+          0.63
+        ],
+        [
+          245,
+          0.09
+        ],
+        [
+          270,
+          0
+        ]
+      ],
+      "drive": [
+        [
+          0,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          62,
+          0.68
+        ],
+        [
+          85,
+          0
+        ],
+        [
+          142,
+          0
+        ],
+        [
+          173,
+          0.55
+        ],
+        [
+          195,
+          1
+        ],
+        [
+          204,
+          0
+        ],
+        [
+          270,
+          0
+        ]
+      ],
+      "ankle_deg": [
+        [
+          0,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          42,
+          32
+        ],
+        [
+          65,
+          48
+        ],
+        [
+          122,
+          26
+        ],
+        [
+          163,
+          36
+        ],
+        [
+          195,
+          22
+        ],
+        [
+          206,
+          0
+        ],
+        [
+          270,
+          0
+        ]
+      ],
+      "note": "x axis is a 0-270 timeline: FlipJump uses f=180t, FlipLand uses f=180+90t; lift = 13.2*u*(1-u), u=sat((f-42)/153)"
+    },
+    "Cast": {
+      "release_frame": {
+        "CastLeft": 83,
+        "CastRight": 87,
+        "CastBoth": 101
+      },
+      "power_envelope": "(0,0),(r-37,0),(r-12,.53),(r+1,1),(r+13,.93),(r+49,0),(180,0)",
+      "load": "(0,0),(.28r,.29),(.62r,1),(.8r,.8),(r+4,0)",
+      "release": "(.62r,0),(r-13,.38),(r+3,1),(r+20,.77),(r+47,.29),(180,0)",
+      "settle": "(r,0),(r+24,1),(r+51,.36),(180,0)",
+      "palm_roll_rad": "1.06*power",
+      "wrist": "-74deg flex and 85deg yaw at full power"
+    },
+    "Hit": {
+      "peak_frame": {
+        "HitLeft": 32,
+        "HitRight": 35,
+        "HitBody": 45,
+        "HitStagger": 49
+      },
+      "recoil": "(0,0),(1+delay,0),(.53*peak+delay,.64),(peak+delay,1),(peak+26+delay,.74),(115+delay,-.09),(151,.05),(180,0)",
+      "delays": "chest 0, neck 7, hip 12, arms 8+3s (spine catches up in sequence)"
+    }
+  },
+  "rules": [
+    "Event frames must stay within 0..180",
+    "FlipJump last pose must equal FlipLand first pose",
+    "Release marker aligns with hand extension, Land with ground contact",
+    "Clips ease in/out of the Idle pose (smooth over 14/17 frames, 8 for Hit)",
+    "Quaternions get gaussian smoothing (sigma 2.3 casts, 1.8 others) on spine/arm joints",
+    "If clip count/length/sampling changes update export4, rb4, post4 and check4"
+  ]
+}

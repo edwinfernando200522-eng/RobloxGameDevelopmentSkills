@@ -17,6 +17,24 @@ This README is only a summary and routing page. It is not the complete skill sou
 - `roblox-professional-gui`: build responsive, authored interfaces with safe areas, constraints, asset previews, animation, and loading screens.
 - `roblox-preload-warmup`: preload, decode, and GPU-warm maps, UI, animations, effects, and terrain materials with bounded retries and timeouts.
 
+### Advanced skills (expert tier)
+
+Start with `ADVANCED_SKILLS_INDEX.md` and `skills/roblox-pro-operating-system/SKILL.md`; they govern every task.
+
+- `roblox-pro-operating-system`: boot sequence, ten professional rules, routing, report template, definition of done.
+- `roblox-proof-pipeline`: prove Luau before Studio (build, pure specs, type gate), Rojo traps, repro-loop-first debugging.
+- `roblox-combat-engine`: moves as data, server-validated hit windows, latency and hit-stop compensation, game feel, cast/flip/hit contracts.
+- `roblox-data-and-purchases`: session-locked saves, exactly-once receipt ledger, safe economy grants.
+- `roblox-security-hardening`: remote validation order, network ownership, text filtering, third-party asset quarantine.
+- `roblox-performance-engineering`: measure-first loop in milliseconds, budgets, ordered fixes, leak hunting.
+- `roblox-npc-ai-bots`: decision models, pathfinding with stuck handling, perception hysteresis, budgets, crowds, bots.
+- `roblox-animation-director`: FK authoring, timing numbers, readability checks, smear frames, loop and contact quality.
+- `roblox-procedural-character-pipeline`: code-built rigged characters and clips, GLB + KeyframeSequence export (Elemental Fighters source included).
+- `roblox-cinematic-cutscenes`: film grammar with Roblox FOV numbers, anime impact timing, camera hand-off.
+- `roblox-live-game-health`: instrumented funnels, pace simulation, honest health checks, tune loop.
+
+Validate with: `python scripts/validate_advanced_skills.py`
+
 The canonical skills live under `skills/`. The `.agents/skills/` and `.claude/skills/` folders contain discovery wrappers for Codex and Claude Code.
 
 The long-form implementation examples are kept in `skills/roblox-character-animation/scripts/dense_animation_engine.luau` and `skills/roblox-terrain-builder/scripts/island_terrain_generator.luau`. They are reference implementations, not permission to mutate a live place without inspection and authorization.
