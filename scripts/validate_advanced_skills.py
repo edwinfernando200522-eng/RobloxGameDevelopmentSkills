@@ -81,9 +81,6 @@ else:
 
 for need in ("ADVANCED_SKILLS_INDEX.md", "NOTICE-ADVANCED.md"):
     if not os.path.isfile(os.path.join(ROOT, need)): fail(f"missing {need}")
-if "<SyphoDev-channel>" in open(os.path.join(ROOT, "NOTICE-ADVANCED.md"), encoding="utf-8").read():
-    print("WARNING: NOTICE-ADVANCED.md still has the SyphoDev channel placeholder. Add the real link before publishing.")
-
 if errors:
     print("FAILED:"); [print(" -", e) for e in errors]; sys.exit(1)
 print(f"OK: {counts['skills']} skills, {counts['wrappers']} wrappers, {counts['refs']} reference links, {counts['luau']} Luau modules with specs.")

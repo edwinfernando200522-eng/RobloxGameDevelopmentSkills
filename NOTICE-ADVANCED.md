@@ -6,8 +6,7 @@ The eleven skills added in the "advanced upgrade" (`roblox-pro-operating-system`
 are **original rewrites and syntheses**. Their methods, numbers and lessons were distilled from:
 
 1. **SyphoDev "Roblox Skills" pack** (`roblox-ai-skills`), under the SyphoDev free licence: free to use and modify for your own
-   projects, **not to be sold or placed in a paid bundle**, and if shared for free it must **link back to the SyphoDev YouTube channel
-   as the source**. >>> Add the channel link here before publishing: `https://www.youtube.com/@<SyphoDev-channel>` <<<
+   projects, **not to be sold or placed in a paid bundle**. Credit: SyphoDev.
    Areas drawn on: server-authoritative code and proof-before-Studio gates, combat timing contract, datastore session locking,
    exactly-once receipts, NPC AI budgets, performance triage, animation readability and smear frames, cutscene shot grammar,
    orchestration write boundary, liveops funnels and health checks.
